@@ -280,7 +280,8 @@ or not (ord_date >= '2012-02-10' and customer_id<3009);
 <img width="1272" height="835" alt="image" src="https://github.com/user-attachments/assets/ef94799b-eb52-4461-bf0a-f3a7bb614edc" />
 
 ## GRADE 
-<img width="772" height="266" alt="image" src="https://github.com/user-attachments/assets/399e20a9-ee81-4bdc-b218-be21a5bbab92" />
+<img width="710" height="216" alt="image" src="https://github.com/user-attachments/assets/e9e27c05-7d1f-455a-a987-016e5733c072" />
+
 
 ## RESULT
 Thus, the SQL queries to implement DML commands have been executed successfully.
